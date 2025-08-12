@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "timestamp": 1752768128128,
+  "chats": [],
+  "worldBooks": [],
+  "userStickers": [],
+  "apiConfig": {
+    "id": "main",
+    "proxyUrl": "https://ai.dianhuomao.shop",
+    "apiKey": "sk-1EBYdQBSuxIOaQ61qwtJ9XYqOM2Grp17WGOip4EVrdfR14ZX",
+    "model": "[500k]gemini-2.5-pro-search"
+  },
+  "globalSettings": {
+    "id": "main",
+    "wallpaper": "linear-gradient(135deg, #89f7fe, #66a6ff)",
+    "fontUrl": "",
+    "enableBackgroundActivity": false,
+    "backgroundActivityInterval": 60,
+    "blockCooldownHours": 1,
+    "appIcons": {
+      "world-book": "https://i.postimg.cc/mZ0vV6tT/IMG-6907.jpg",
+      "qq": "https://i.postimg.cc/gJ7Dz5fj/IMG-6906.jpg",
+      "api-settings": "https://i.postimg.cc/RhnTNdBR/IMG-6908.jpg",
+      "wallpaper": "https://i.postimg.cc/WbgQy6kg/IMG-6909.jpg",
+      "font": "https://files.catbox.moe/j1kn1a.jpeg"
+    }
+  },
+  "personaPresets": [],
+  "qzonePosts": [],
+  "qzoneAlbums": [],
+  "qzonePhotos": [],
+  "favorites": [],
+  "qzoneGroups": [],
+  "memories": []
+}
